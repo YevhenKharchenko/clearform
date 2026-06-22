@@ -1,6 +1,6 @@
 .footer {
-  background: #f7f9fc;
-  border-top: 1px solid #a8b4c7;
+  background: #0f1115;
+  border-top: 1px solid #52565c;
 
   @include media(desktop) {
   }
@@ -47,7 +47,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 80px;
+  gap: 146px;
 
   @include media(desktop) {
     gap: 64px;
@@ -58,25 +58,25 @@
 }
 
 .footer-link {
-  font-family: 'Manrope', sans-serif;
+  font-family: 'Agdasima', sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
   text-decoration: underline;
   text-decoration-skip-ink: none;
-  color: #07102f;
+  color: #e5e1d7;
 
   @include media(desktop) {
   }
 }
 
 .footer-text {
-  font-family: 'Manrope', sans-serif;
+  font-family: 'Agdasima', sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
   text-align: center;
-  color: #07102f;
+  color: #e5e1d7;
 
   @include media(desktop) {
     order: 1;
