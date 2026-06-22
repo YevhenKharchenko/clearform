@@ -1,0 +1,161 @@
+.characters-section {
+  @include media(desktop) {
+  }
+}
+
+.characters-bg-wrapper {
+  padding-top: 68px;
+  padding-bottom: 80px;
+  max-width: 375px;
+  margin-left: auto;
+  margin-right: auto;
+  overflow: hidden;
+  position: relative;
+
+  @include media(desktop) {
+    max-width: 1440px;
+  }
+}
+
+.characters-container {
+}
+
+.characters-title {
+  @include media(desktop) {
+  }
+}
+
+.characters-subtitle {
+  @include media(desktop) {
+  }
+}
+
+.characters-swiper-container {
+  max-width: 280px;
+  margin-left: auto;
+  margin-right: auto;
+
+  @include media(desktop) {
+    max-width: 1440px;
+  }
+}
+
+.characters-swiper-container.show {
+  visibility: visible;
+}
+
+.characters-swiper-wrapper {
+  @include media(desktop) {
+  }
+}
+
+.characters-slide {
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  max-width: 280px;
+
+  @include media(desktop) {
+    max-width: 465px;
+  }
+}
+
+.characters-img {
+  @include media(desktop) {
+  }
+}
+
+.characters-item-text-wrapper {
+  padding: 0 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+
+  @include media(desktop) {
+  }
+}
+
+.characters-item-name {
+  padding-bottom: 7px;
+  border-bottom: 1px solid #6948a0;
+  font-family: 'Agdasima', sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 1.5;
+  text-transform: uppercase;
+  text-align: center;
+  color: #e5e1d7;
+  width: 100%;
+  margin-bottom: 8px;
+
+  @include media(desktop) {
+    font-size: 32px;
+  }
+}
+
+.characters-item-text {
+  font-family: 'Agdasima', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+  color: #a19984;
+  max-width: 180px;
+
+  @include media(desktop) {
+    font-size: 24px;
+    max-width: max-content;
+  }
+}
+
+.controls {
+  display: none;
+
+  @include media(desktop) {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    gap: 18px;
+    position: absolute;
+    top: 523px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1;
+  }
+}
+
+.arrow-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.3s ease-in-out;
+
+  &:active {
+    transform: scale(0.9);
+  }
+
+  @include media(desktop) {
+    &:hover {
+      transform: scale(1.1);
+
+      .arrow-icon {
+      }
+    }
+  }
+
+  &[disabled] {
+    cursor: not-allowed;
+    opacity: 0.5;
+
+    &:hover {
+      transform: none;
+    }
+  }
+}
+
+.arrow-icon {
+}

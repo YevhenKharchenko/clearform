@@ -33,9 +33,13 @@
 }
 
 .contact-subtitle {
+  max-width: 217px;
+  margin-left: auto;
+  margin-right: auto;
   margin-bottom: 48px;
 
   @include media(desktop) {
+    max-width: max-content;
   }
 }
 
@@ -45,22 +49,25 @@
 }
 
 .contact-email-link {
-  font-family: 'Manrope', sans-serif;
+  font-family: 'Agdasima', sans-serif;
   font-weight: 400;
   font-size: 24px;
   line-height: 1.5;
-  color: #07102f;
+  color: #e5e1d7;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 16px;
+  max-width: max-content;
+  margin-left: auto;
+  margin-right: auto;
 
   @include media(desktop) {
   }
 }
 
 .email-icon {
-  min-width: 32px;
+  min-width: 48px;
 
   @include media(desktop) {
   }

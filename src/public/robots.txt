@@ -3,4 +3,4 @@ Disallow: /admin/
 Disallow: /private/
 Allow: /
 
-Sitemap: https://outerform.pro/sitemap.xml
+Sitemap: https://clearform.space/sitemap.xml

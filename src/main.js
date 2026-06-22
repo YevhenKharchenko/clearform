@@ -1,4 +1,4 @@
 import './js/header.js';
-import './js/gameplay.js';
-import './js/testimonials.js';
+import './js/features.js';
+import './js/characters.js';
 import './js/faq.js';

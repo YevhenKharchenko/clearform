@@ -22,54 +22,34 @@
 }
 
 .about-content-wrapper {
-  padding: 0 10px;
   display: flex;
   flex-direction: column;
   align-items: center;
+  gap: 32px;
 
   @include media(desktop) {
-    padding: 0;
-    flex-direction: row;
+    flex-direction: row-reverse;
     justify-content: center;
-    gap: 32px;
   }
 }
 
-.about-top-text {
-  font-family: 'Manrope', sans-serif;
+.about-text {
+  font-family: 'Agdasima', sans-serif;
   font-weight: 400;
-  font-size: 16px;
+  font-size: 24px;
   line-height: 1.5;
   text-align: center;
-  color: #07102f;
+  color: #e5e1d7;
 
   @include media(desktop) {
-    max-width: 381px;
-    order: 1;
-  }
-}
-
-.about-bottom-text {
-  font-family: 'Manrope', sans-serif;
-  font-weight: 400;
-  font-size: 16px;
-  line-height: 1.5;
-  text-align: center;
-  color: #07102f;
-
-  @include media(desktop) {
-    max-width: 381px;
-    order: 3;
+    text-align: left;
+    max-width: 656px;
   }
 }
 
 .about-img-wrapper {
-  margin-bottom: 32px;
-
   @include media(desktop) {
-    min-width: 218px;
-    margin: 0;
-    order: 2;
+    min-width: 370px;
   }
 }
 

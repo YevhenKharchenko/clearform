@@ -51,12 +51,16 @@ html {
 }
 
 .section-title-wrapper {
-  background: #07102f;
-  border-bottom: 1px dashed #52565c;
+  background: #0f1115;
   padding-top: 80px;
   padding-bottom: 16px;
+  background-image: url(../img/about/title-bg-mob.png);
+  background-repeat: no-repeat;
+  background-position: bottom center;
+  background-size: auto;
 
   @include media(desktop) {
+    background-image: url(../img/about/title-bg-desk.png);
   }
 }
 

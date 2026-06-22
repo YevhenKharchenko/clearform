@@ -9,6 +9,7 @@
   max-width: 375px;
   margin-left: auto;
   margin-right: auto;
+  overflow: hidden;
 
   @include media(desktop) {
     max-width: 1440px;
@@ -26,45 +27,47 @@
 }
 
 .features-subtitle {
-  max-width: 323px;
+  @include media(desktop) {
+  }
+}
+
+.features-swiper-container {
+  max-width: 280px;
   margin-left: auto;
   margin-right: auto;
 
   @include media(desktop) {
-    max-width: 729px;
+    max-width: 1440px;
   }
 }
 
-.features-list {
-  display: flex;
-  flex-direction: column;
-  gap: 24px;
+.features-swiper-container.show {
+  visibility: visible;
+}
 
+.features-swiper-wrapper {
   @include media(desktop) {
-    flex-direction: row;
+    display: flex;
     justify-content: center;
     align-items: stretch;
+    gap: 24px;
   }
 }
 
 .features-slide {
-  border: 1px solid #d79527;
-  border-radius: 8px;
+  background: linear-gradient(180deg, #15171c 0%, #0f1115 100%);
   padding: 24px 16px;
-  display: flex;
+  display: flex !important;
   flex-direction: column;
   align-items: center;
   gap: 32px;
+  max-width: 280px;
+  min-height: 228px;
 
   @include media(desktop) {
-    width: 100%;
-    max-width: 180px;
-
-    &:nth-child(3) {
-      .features-item-title {
-        max-width: 128px;
-      }
-    }
+    width: 100% !important;
+    max-width: 190px;
+    min-height: 264px;
   }
 }
 
@@ -87,27 +90,39 @@
 
 .features-item-title {
   padding-bottom: 7px;
-  border-bottom: 1px solid #5385cf;
-  font-family: 'Manrope', sans-serif;
+  border-bottom: 1px solid #0b9562;
+  font-family: 'Agdasima', sans-serif;
   font-weight: 400;
-  font-size: 16px;
+  font-size: 24px;
   line-height: 1.5;
+  text-transform: uppercase;
   text-align: center;
-  color: #07102f;
+  color: #e5e1d7;
+  width: 100%;
   margin-bottom: 8px;
 
   @include media(desktop) {
   }
 }
 
-.features-item-text {
-  font-family: 'Manrope', sans-serif;
-  font-weight: 400;
-  font-size: 12px;
-  line-height: 1.5;
-  text-align: center;
-  color: #172144;
+.features-title-br {
+  display: none;
 
   @include media(desktop) {
+    display: block;
+  }
+}
+
+.features-item-text {
+  font-family: 'Agdasima', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+  color: #a19984;
+  max-width: 188px;
+
+  @include media(desktop) {
+    max-width: max-content;
   }
 }

@@ -24,116 +24,76 @@
   }
 }
 
-.gameplay-swiper-container {
-  max-width: 290px;
-  margin-left: auto;
-  margin-right: auto;
+.gameplay-list {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
 
   @include media(desktop) {
-    max-width: 1440px;
-  }
-}
-
-.gameplay-swiper-container.show {
-  visibility: visible;
-}
-
-.gameplay-swiper-wrapper {
-  @include media(desktop) {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 32px;
   }
 }
 
 .gameplay-slide {
-  background: #eaf0f8;
-  border: 1px solid #a8b4c7;
-  border-radius: 8px;
-  padding: 15px 23px;
-  display: flex !important;
+  background: #15171c;
+  display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 28px;
 
   @include media(desktop) {
-    padding: 15px;
-    width: 100% !important;
-    max-width: 343px;
-
-    &:nth-child(4) {
-      max-width: 531px;
-
-      .gameplay-item-text-wrapper {
-        @include media(desktop) {
-          max-width: 475px;
-        }
-      }
-    }
-
-    &:nth-child(5) {
-      max-width: 531px;
-
-      .gameplay-item-text-wrapper {
-        @include media(desktop) {
-          max-width: 475px;
-        }
-      }
-    }
+    flex-direction: row;
+    gap: 16px;
+    width: 100%;
+    max-width: 1058px;
+    margin-left: auto;
+    margin-right: auto;
   }
 }
 
 .gameplay-img {
   @include media(desktop) {
+    min-width: 728px;
   }
 }
 
 .gameplay-item-text-wrapper {
+  padding: 28px 24px 12px;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 8px;
-  width: 100%;
-  max-width: 218px;
+  gap: 12px;
 
   @include media(desktop) {
-    max-width: 287px;
+    padding: 26px 24px;
+    gap: 24px;
   }
 }
 
 .gameplay-item-title {
-  border-bottom: 1px solid #a8b4c7;
-  padding-bottom: 7px;
-  font-family: 'Manrope', sans-serif;
+  border-bottom: 1px solid #52565c;
+  padding-bottom: 11px;
+  font-family: 'Agdasima', sans-serif;
   font-weight: 400;
-  font-size: 24px;
+  font-size: 32px;
   line-height: 1.5;
   text-align: center;
-  color: #07102f;
+  color: #e5e1d7;
   width: 100%;
 
   @include media(desktop) {
-  }
-}
-
-.gameplay-title-br {
-  @include media(desktop) {
-    display: none;
+    padding-bottom: 23px;
+    text-align: left;
   }
 }
 
 .gameplay-item-text {
-  font-family: 'Manrope', sans-serif;
+  font-family: 'Agdasima', sans-serif;
   font-weight: 400;
-  font-size: 16px;
+  font-size: 24px;
   line-height: 1.5;
   text-align: center;
-  color: #172144;
-  max-width: 204px;
+  color: #a19984;
 
   @include media(desktop) {
-    max-width: max-content;
+    text-align: left;
   }
 }

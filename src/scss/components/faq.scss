@@ -54,7 +54,7 @@
 }
 
 .faq-item-question-wrapper {
-  border-bottom: 1px solid #a8b4c7;
+  border-bottom: 1px solid #52565c;
   padding-top: 8px;
   padding-bottom: 7px;
 
@@ -95,16 +95,17 @@
 
 .faq-icon {
   min-width: 24px;
-  fill: #d79527;
+  stroke: #e5e1d7;
+  fill: #b36c2d;
   transition: fill 0.3s ease-in-out;
 }
 
 .faq-btn-text {
-  font-family: 'Manrope', sans-serif;
+  font-family: 'Agdasima', sans-serif;
   font-weight: 400;
   font-size: 24px;
   line-height: 1.5;
-  color: #172144;
+  color: #a19984;
   text-align: left;
 
   @include media(desktop) {
@@ -112,11 +113,11 @@
 }
 
 .faq-bottom-text {
-  font-family: 'Manrope', sans-serif;
+  font-family: 'Agdasima', sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
-  color: #07102f;
+  color: #e5e1d7;
 
   @include media(desktop) {
   }
@@ -145,7 +146,7 @@
 }
 
 .faq-list-item.faq-open .faq-icon {
-  fill: #1c8257;
+  fill: #0b9562;
 
   @include media(desktop) {
   }
