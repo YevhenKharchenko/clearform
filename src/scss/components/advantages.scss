@@ -1,0 +1,107 @@
+.advantages-section {
+  @include media(desktop) {
+  }
+}
+
+.advantages-bg-wrapper {
+  padding-top: 80px;
+  padding-bottom: 80px;
+  max-width: 375px;
+  margin-left: auto;
+  margin-right: auto;
+
+  @include media(desktop) {
+    max-width: 1440px;
+  }
+}
+
+.advantages-container {
+  @include media(desktop) {
+  }
+}
+
+.advantages-content-wrapper {
+  @include media(desktop) {
+  }
+}
+
+.advantages-subtitle {
+  max-width: 280px;
+  margin-left: auto;
+  margin-right: auto;
+
+  @include media(desktop) {
+    max-width: max-content;
+  }
+}
+
+.advantages-list {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+
+  @include media(desktop) {
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+  }
+}
+
+.advantages-slide {
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  @include media(desktop) {
+    padding: 0;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    width: 100%;
+    max-width: 210px;
+  }
+}
+
+.advantages-icon {
+  min-width: 40px;
+
+  @include media(desktop) {
+  }
+}
+
+.advantages-item-text-wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+
+  @include media(desktop) {
+  }
+}
+
+.advantages-item-title {
+  padding-bottom: 7px;
+  border-bottom: 1px solid #d79527;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #07102f;
+  margin-bottom: 8px;
+
+  @include media(desktop) {
+    text-align: center;
+  }
+}
+
+.advantages-item-text {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #172144;
+
+  @include media(desktop) {
+    text-align: center;
+  }
+}

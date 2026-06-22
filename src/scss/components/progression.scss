@@ -1,0 +1,94 @@
+.progression-section {
+  @include media(desktop) {
+  }
+}
+
+.progression-bg-wrapper {
+  padding-top: 80px;
+  padding-bottom: 80px;
+
+  @include media(desktop) {
+  }
+}
+
+.progression-container {
+  padding: 0;
+
+  @include media(desktop) {
+    padding: 0 120px;
+  }
+}
+
+.progression-subtitle {
+  max-width: 296px;
+  margin-left: auto;
+  margin-right: auto;
+
+  @include media(desktop) {
+    max-width: max-content;
+  }
+}
+
+.progression-content-wrapper {
+  @include media(desktop) {
+  }
+}
+
+.progression-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 48px;
+
+  @include media(desktop) {
+  }
+}
+
+.progression-list-item {
+  @include media(desktop) {
+  }
+}
+
+.progression-img {
+  @include media(desktop) {
+  }
+}
+
+.progression-item-text-wrapper {
+  background: #f7f9fc;
+  border-bottom: 1px solid #a8b4c7;
+  border-left: 1px solid #a8b4c7;
+  border-right: 1px solid #a8b4c7;
+  padding: 24px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  @include media(desktop) {
+    display: none;
+  }
+}
+
+.progression-item-title {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 1.5;
+  text-align: center;
+  color: #07102f;
+
+  @include media(desktop) {
+  }
+}
+
+.progression-item-text {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+  color: #172144;
+
+  @include media(desktop) {
+  }
+}

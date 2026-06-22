@@ -1,0 +1,89 @@
+.benefits-section {
+  @include media(desktop) {
+  }
+}
+
+.benefits-bg-wrapper {
+  padding-top: 80px;
+  padding-bottom: 80px;
+  max-width: 375px;
+  margin-left: auto;
+  margin-right: auto;
+
+  @include media(desktop) {
+    max-width: 1440px;
+  }
+}
+
+.benefits-container {
+  @include media(desktop) {
+  }
+}
+
+.benefits-subtitle {
+  @include media(desktop) {
+  }
+}
+
+.benefits-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+
+  @include media(desktop) {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 64px;
+  }
+}
+
+.benefits-img {
+  margin-left: auto;
+  margin-right: auto;
+
+  @include media(desktop) {
+    margin: 0;
+    min-width: 508px;
+  }
+}
+
+.benefits-list {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+
+  @include media(desktop) {
+    width: 100%;
+    max-width: 322px;
+  }
+}
+
+.benefits-slide {
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+
+  @include media(desktop) {
+    padding: 0;
+  }
+}
+
+.benefits-icon {
+  min-width: 32px;
+
+  @include media(desktop) {
+  }
+}
+
+.benefits-item-text {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #07102f;
+
+  @include media(desktop) {
+  }
+}

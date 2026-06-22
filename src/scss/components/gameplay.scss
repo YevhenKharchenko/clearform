@@ -1,0 +1,139 @@
+.gameplay-section {
+}
+
+.gameplay-bg-wrapper {
+  padding-top: 80px;
+  padding-bottom: 80px;
+  max-width: 375px;
+  margin-left: auto;
+  margin-right: auto;
+  overflow: hidden;
+
+  @include media(desktop) {
+    max-width: 1440px;
+  }
+}
+
+.gameplay-container {
+  @include media(desktop) {
+  }
+}
+
+.gameplay-subtitle {
+  @include media(desktop) {
+  }
+}
+
+.gameplay-swiper-container {
+  max-width: 290px;
+  margin-left: auto;
+  margin-right: auto;
+
+  @include media(desktop) {
+    max-width: 1440px;
+  }
+}
+
+.gameplay-swiper-container.show {
+  visibility: visible;
+}
+
+.gameplay-swiper-wrapper {
+  @include media(desktop) {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+  }
+}
+
+.gameplay-slide {
+  background: #eaf0f8;
+  border: 1px solid #a8b4c7;
+  border-radius: 8px;
+  padding: 15px 23px;
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+
+  @include media(desktop) {
+    padding: 15px;
+    width: 100% !important;
+    max-width: 343px;
+
+    &:nth-child(4) {
+      max-width: 531px;
+
+      .gameplay-item-text-wrapper {
+        @include media(desktop) {
+          max-width: 475px;
+        }
+      }
+    }
+
+    &:nth-child(5) {
+      max-width: 531px;
+
+      .gameplay-item-text-wrapper {
+        @include media(desktop) {
+          max-width: 475px;
+        }
+      }
+    }
+  }
+}
+
+.gameplay-img {
+  @include media(desktop) {
+  }
+}
+
+.gameplay-item-text-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  max-width: 218px;
+
+  @include media(desktop) {
+    max-width: 287px;
+  }
+}
+
+.gameplay-item-title {
+  border-bottom: 1px solid #a8b4c7;
+  padding-bottom: 7px;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 1.5;
+  text-align: center;
+  color: #07102f;
+  width: 100%;
+
+  @include media(desktop) {
+  }
+}
+
+.gameplay-title-br {
+  @include media(desktop) {
+    display: none;
+  }
+}
+
+.gameplay-item-text {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+  color: #172144;
+  max-width: 204px;
+
+  @include media(desktop) {
+    max-width: max-content;
+  }
+}
